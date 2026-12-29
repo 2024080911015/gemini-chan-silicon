@@ -1,0 +1,11 @@
+{
+  "name": "gemini-chan-silicon",
+  "displayName": "Gemini · Silicon",
+  "version": "1.0.0",
+  "logo": "assets/logo.png",
+  "description": "Fan-made fourth element for Gemini-chan Antigravity themes — Silicon (14 Si, Dark). Deep petrol-teal palette with mint circuitry. Includes normal-proportion Gemini-chan pet skin (Wafer Spin / Crystal Compiler / Circuit Debugger / Low-Power Mode). Character design referenced from OrangeOrcaDraws' Gemini-chan.",
+  "author": {
+    "name": "Conglei Zhao / Grok Bot + GPT-6.3 Astra",
+    "url": "https://github.com/2024080911015"
+  }
+}

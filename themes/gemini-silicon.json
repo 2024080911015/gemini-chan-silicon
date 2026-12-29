@@ -1,0 +1,40 @@
+{
+  "id": "gemini-silicon",
+  "label": "Gemini \u00b7 Silicon",
+  "mode": "dark",
+  "seeds": {
+    "background": "#101B20",
+    "foreground": "#DCEDEB",
+    "primary": "#7DE4CE",
+    "primaryForeground": "#0D2525",
+    "sidebar": "#0D171C",
+    "card": "#19292F",
+    "homeGlow": "#63FFE033",
+    "border": "#30464D",
+    "cardBorder": "#3A555C",
+    "success": "#7DE4CE",
+    "warning": "#F2CD8B",
+    "error": "#FF929F",
+    "sidebarStrong": "#081216",
+    "cardStrong": "#20353B",
+    "borderStrong": "#496A72",
+    "cardBorderStrong": "#568087"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-silicon.svg",
+      "rendering": "auto",
+      "opacity": 0.92
+    },
+    "chat": {
+      "src": "assets/chat-silicon.svg",
+      "rendering": "auto",
+      "opacity": 0.95
+    },
+    "chatColumn": {
+      "src": "assets/chatcol-silicon.svg",
+      "rendering": "auto",
+      "opacity": 0.92
+    }
+  }
+}

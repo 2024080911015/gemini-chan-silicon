@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "kind": "skin",
+  "id": "gemini-silicon",
+  "characterId": "gemini",
+  "name": {
+    "en": "Gemini · Silicon",
+    "zh": "Gemini · 硅",
+    "zh-TW": "Gemini · 矽",
+    "ja": "Gemini · Silicon",
+    "ko": "Gemini · Silicon"
+  },
+  "priority": 20,
+  "actions": {
+    "idle": {
+      "frames": [
+        "idle-01.png",
+        "idle-02.png"
+      ]
+    },
+    "coding": {
+      "frames": [
+        "coding-01.png",
+        "coding-02.png"
+      ]
+    },
+    "error": {
+      "frames": [
+        "error-01.png",
+        "error-02.png"
+      ]
+    },
+    "sleeping": {
+      "frames": [
+        "sleeping-01.png",
+        "sleeping-02.png"
+      ]
+    }
+  }
+}
